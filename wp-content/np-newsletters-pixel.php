@@ -17,7 +17,7 @@
 		if ( ! isset( $_GET["id"] ) || ! isset( $_GET["tid"] ) || ! isset( $_GET["em"] ) ) {
 			exit;
 		}
-		$file = "/files/2026/11/newspack_newsletters_pixel_log_lNHyFm";
+		$file = "/files/2026/12/newspack_newsletters_pixel_log_B6Yyzp";
 		$id = $_GET["id"];
 		$tid = $_GET["tid"];
 		$email_address = $_GET["em"];
